@@ -1,0 +1,2 @@
+:root { --primary: #2563eb; --bg: #eef6ff; --ink: #0f172a; }
+body { font-family: system-ui, sans-serif; background: var(--bg); color: var(--ink); margin: 0; padding: 24px; }

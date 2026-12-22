@@ -1,0 +1,402 @@
+{
+  "platformTitle": "Grade 8 Reveal Math Course 3",
+  "version": "1.0-g8-reveal",
+  "grades": [
+    {
+      "grade": 8,
+      "label": "Grade 8",
+      "courses": [
+        {
+          "id": "g8-reveal-course3",
+          "title": "Reveal Math Course 3",
+          "chapters": [
+            {
+              "id": "g8-mod01-exponents-scientific",
+              "number": 1,
+              "title": "Module 1: Exponents and Scientific Notation",
+              "dataFile": "data/questions/g8-reveal-course3/mod01-exponents-scientific.json",
+              "questionCount": 20,
+              "lessons": [
+                {
+                  "code": "1-1",
+                  "title": "Powers and Exponents",
+                  "page": "3"
+                },
+                {
+                  "code": "1-2",
+                  "title": "Multiply and Divide Monomials",
+                  "page": "13"
+                },
+                {
+                  "code": "1-3",
+                  "title": "Powers of Monomials",
+                  "page": "25"
+                },
+                {
+                  "code": "1-4",
+                  "title": "Zero and Negative Exponents",
+                  "page": "33"
+                },
+                {
+                  "code": "1-5",
+                  "title": "Scientific Notation",
+                  "page": "43"
+                },
+                {
+                  "code": "1-6",
+                  "title": "Compute with Scientific Notation",
+                  "page": "55"
+                }
+              ]
+            },
+            {
+              "id": "g8-mod02-real-numbers",
+              "number": 2,
+              "title": "Module 2: Real Numbers",
+              "dataFile": "data/questions/g8-reveal-course3/mod02-real-numbers.json",
+              "questionCount": 20,
+              "lessons": [
+                {
+                  "code": "2-1",
+                  "title": "Terminating and Repeating Decimals",
+                  "page": "69"
+                },
+                {
+                  "code": "2-2",
+                  "title": "Roots",
+                  "page": "79"
+                },
+                {
+                  "code": "2-3",
+                  "title": "Real Numbers",
+                  "page": "91"
+                },
+                {
+                  "code": "2-4",
+                  "title": "Estimate Irrational Numbers",
+                  "page": "101"
+                },
+                {
+                  "code": "2-5",
+                  "title": "Compare and Order Real Numbers",
+                  "page": "111"
+                }
+              ]
+            },
+            {
+              "id": "g8-mod03-equations-variables-both-sides",
+              "number": 3,
+              "title": "Module 3: Solve Equations with Variables on Each Side",
+              "dataFile": "data/questions/g8-reveal-course3/mod03-equations-variables-both-sides.json",
+              "questionCount": 20,
+              "lessons": [
+                {
+                  "code": "3-1",
+                  "title": "Solve Equations with Variables on Each Side",
+                  "page": "129"
+                },
+                {
+                  "code": "3-2",
+                  "title": "Write and Solve Equations with Variables on Each Side",
+                  "page": "137"
+                },
+                {
+                  "code": "3-3",
+                  "title": "Solve Multi-Step Equations",
+                  "page": "145"
+                },
+                {
+                  "code": "3-4",
+                  "title": "Write and Solve Multi-Step Equations",
+                  "page": "151"
+                },
+                {
+                  "code": "3-5",
+                  "title": "Determine the Number of Solutions",
+                  "page": "159"
+                }
+              ]
+            },
+            {
+              "id": "g8-mod04-linear-relationships-slope",
+              "number": 4,
+              "title": "Module 4: Linear Relationships and Slope",
+              "dataFile": "data/questions/g8-reveal-course3/mod04-linear-relationships-slope.json",
+              "questionCount": 20,
+              "lessons": [
+                {
+                  "code": "4-1",
+                  "title": "Proportional Relationships and Slope",
+                  "page": "175"
+                },
+                {
+                  "code": "4-2",
+                  "title": "Slope of a Line",
+                  "page": "191"
+                },
+                {
+                  "code": "4-3",
+                  "title": "Similar Triangles and Slope",
+                  "page": "205"
+                },
+                {
+                  "code": "4-4",
+                  "title": "Direct Variation",
+                  "page": "213"
+                },
+                {
+                  "code": "4-5",
+                  "title": "Slope-Intercept Form",
+                  "page": "225"
+                },
+                {
+                  "code": "4-6",
+                  "title": "Graph Linear Equations",
+                  "page": "237"
+                }
+              ]
+            },
+            {
+              "id": "g8-mod05-functions",
+              "number": 5,
+              "title": "Module 5: Functions",
+              "dataFile": "data/questions/g8-reveal-course3/mod05-functions.json",
+              "questionCount": 20,
+              "lessons": [
+                {
+                  "code": "5-1",
+                  "title": "Identify Functions",
+                  "page": "253"
+                },
+                {
+                  "code": "5-2",
+                  "title": "Function Tables",
+                  "page": "263"
+                },
+                {
+                  "code": "5-3",
+                  "title": "Construct Linear Functions",
+                  "page": "273"
+                },
+                {
+                  "code": "5-4",
+                  "title": "Compare Functions",
+                  "page": "285"
+                },
+                {
+                  "code": "5-5",
+                  "title": "Nonlinear Functions",
+                  "page": "293"
+                },
+                {
+                  "code": "5-6",
+                  "title": "Qualitative Graphs",
+                  "page": "305"
+                }
+              ]
+            },
+            {
+              "id": "g8-mod06-systems-linear-equations",
+              "number": 6,
+              "title": "Module 6: Systems of Linear Equations",
+              "dataFile": "data/questions/g8-reveal-course3/mod06-systems-linear-equations.json",
+              "questionCount": 20,
+              "lessons": [
+                {
+                  "code": "6-1",
+                  "title": "Solve Systems of Equations by Graphing",
+                  "page": "319"
+                },
+                {
+                  "code": "6-2",
+                  "title": "Determine Number of Solutions",
+                  "page": "331"
+                },
+                {
+                  "code": "6-3",
+                  "title": "Solve Systems of Equations by Substitution",
+                  "page": "341"
+                },
+                {
+                  "code": "6-4",
+                  "title": "Solve Systems of Equations by Elimination",
+                  "page": "351"
+                },
+                {
+                  "code": "6-5",
+                  "title": "Write and Solve Systems of Equations",
+                  "page": "363"
+                }
+              ]
+            },
+            {
+              "id": "g8-mod07-triangles-pythagorean",
+              "number": 7,
+              "title": "Module 7: Triangles and the Pythagorean Theorem",
+              "dataFile": "data/questions/g8-reveal-course3/mod07-triangles-pythagorean.json",
+              "questionCount": 20,
+              "lessons": [
+                {
+                  "code": "7-1",
+                  "title": "Angle Relationships and Parallel Lines",
+                  "page": "381"
+                },
+                {
+                  "code": "7-2",
+                  "title": "Angle Relationships and Triangles",
+                  "page": "393"
+                },
+                {
+                  "code": "7-3",
+                  "title": "The Pythagorean Theorem",
+                  "page": "405"
+                },
+                {
+                  "code": "7-4",
+                  "title": "Converse of the Pythagorean Theorem",
+                  "page": "417"
+                },
+                {
+                  "code": "7-5",
+                  "title": "Distance on the Coordinate Plane",
+                  "page": "423"
+                }
+              ]
+            },
+            {
+              "id": "g8-mod08-transformations",
+              "number": 8,
+              "title": "Module 8: Transformations",
+              "dataFile": "data/questions/g8-reveal-course3/mod08-transformations.json",
+              "questionCount": 20,
+              "lessons": [
+                {
+                  "code": "8-1",
+                  "title": "Translations",
+                  "page": "435"
+                },
+                {
+                  "code": "8-2",
+                  "title": "Reflections",
+                  "page": "445"
+                },
+                {
+                  "code": "8-3",
+                  "title": "Rotations",
+                  "page": "455"
+                },
+                {
+                  "code": "8-4",
+                  "title": "Dilations",
+                  "page": "465"
+                }
+              ]
+            },
+            {
+              "id": "g8-mod09-congruence-similarity",
+              "number": 9,
+              "title": "Module 9: Congruence and Similarity",
+              "dataFile": "data/questions/g8-reveal-course3/mod09-congruence-similarity.json",
+              "questionCount": 20,
+              "lessons": [
+                {
+                  "code": "9-1",
+                  "title": "Congruence and Transformations",
+                  "page": "481"
+                },
+                {
+                  "code": "9-2",
+                  "title": "Congruence and Corresponding Parts",
+                  "page": "493"
+                },
+                {
+                  "code": "9-3",
+                  "title": "Similarity and Transformations",
+                  "page": "501"
+                },
+                {
+                  "code": "9-4",
+                  "title": "Similarity and Corresponding Parts",
+                  "page": "513"
+                },
+                {
+                  "code": "9-5",
+                  "title": "Indirect Measurement",
+                  "page": "523"
+                }
+              ]
+            },
+            {
+              "id": "g8-mod10-volume",
+              "number": 10,
+              "title": "Module 10: Volume",
+              "dataFile": "data/questions/g8-reveal-course3/mod10-volume.json",
+              "questionCount": 20,
+              "lessons": [
+                {
+                  "code": "10-1",
+                  "title": "Volume of Cylinders",
+                  "page": "535"
+                },
+                {
+                  "code": "10-2",
+                  "title": "Volume of Cones",
+                  "page": "543"
+                },
+                {
+                  "code": "10-3",
+                  "title": "Volume of Spheres",
+                  "page": "551"
+                },
+                {
+                  "code": "10-4",
+                  "title": "Find Missing Dimensions",
+                  "page": "559"
+                },
+                {
+                  "code": "10-5",
+                  "title": "Volume of Composite Solids",
+                  "page": "567"
+                }
+              ]
+            },
+            {
+              "id": "g8-mod11-scatter-plots-two-way",
+              "number": 11,
+              "title": "Module 11: Scatter Plots and Two-Way Tables",
+              "dataFile": "data/questions/g8-reveal-course3/mod11-scatter-plots-two-way.json",
+              "questionCount": 20,
+              "lessons": [
+                {
+                  "code": "11-1",
+                  "title": "Scatter Plots",
+                  "page": "581"
+                },
+                {
+                  "code": "11-2",
+                  "title": "Draw Lines of Fit",
+                  "page": "591"
+                },
+                {
+                  "code": "11-3",
+                  "title": "Equations for Lines of Fit",
+                  "page": "599"
+                },
+                {
+                  "code": "11-4",
+                  "title": "Two-Way Tables",
+                  "page": "609"
+                },
+                {
+                  "code": "11-5",
+                  "title": "Associations in Two-Way Tables",
+                  "page": "619"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CurriculumIndex",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "grades"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "type": "string"
+    },
+    "grades": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "grade",
+          "label",
+          "courses"
+        ],
+        "properties": {
+          "grade": {
+            "type": "integer"
+          },
+          "label": {
+            "type": "string"
+          },
+          "courses": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "id",
+                "title",
+                "chapters"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "title": {
+                  "type": "string"
+                },
+                "chapters": {
+                  "type": "array"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

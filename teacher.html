@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Math Platform — Teacher Dashboard</title>
+  <link rel="stylesheet" href="assets/css/theme.css" />
+  <style>
+    .container { max-width: 960px; margin: 0 auto; }
+    .card { background:#fff; border-radius:12px; padding:20px; margin-bottom:16px; box-shadow:0 2px 8px rgba(15,23,42,0.08); }
+    table { width:100%; border-collapse:collapse; margin-top:12px; font-size:14px; }
+    th, td { text-align:left; padding:10px; border-bottom:1px solid #e2e8f0; }
+    button { padding:8px 12px; border-radius:8px; border:1px solid #cbd5e1; background:#fff; cursor:pointer; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header style="display:flex; justify-content:space-between; align-items:center; margin-bottom:16px;">
+      <div>
+        <h1 style="margin:0;">Teacher Dashboard</h1>
+        <p style="margin:4px 0 0; color:#475569;">Curriculum coverage &amp; local practice logs.</p>
+      </div>
+      <a href="index.html" style="color:#2563eb;">← Student Portal</a>
+    </header>
+    <section class="card">
+      <div style="display:flex; justify-content:space-between; align-items:center;">
+        <h2 style="margin:0; font-size:18px;">Recent Local Practice Scores</h2>
+        <button id="clear-logs-btn">Clear Logs</button>
+      </div>
+      <table>
+        <thead><tr><th>Student</th><th>Mode</th><th>Chapter</th><th>Score</th><th>Date</th></tr></thead>
+        <tbody id="logs-body"></tbody>
+      </table>
+    </section>
+  </div>
+  <script src="assets/js/auth-sync.js"></script>
+  <script>
+    const tbody = document.getElementById('logs-body');
+    const logs = JSON.parse(localStorage.getItem('mathPlatformScores') || '[]').reverse();
+    tbody.innerHTML = logs.length
+      ? logs.map(r => `<tr><td>${r.studentName || 'Student'}</td><td>${r.mode || 'quiz'}</td><td>${r.chapterTitle || r.chapterId}</td><td>${r.score}/${r.total} (${r.pct}%)</td><td>${new Date(r.timestamp).toLocaleString()}</td></tr>`).join('')
+      : '<tr><td colspan="5" style="color:#64748b;">No practice attempts recorded yet.</td></tr>';
+    document.getElementById('clear-logs-btn').addEventListener('click', () => {
+      localStorage.removeItem('mathPlatformScores');
+      location.reload();
+    });
+  </script>
+</body>
+</html>
